@@ -1,0 +1,63 @@
+{
+  "0": {
+    "segment_name": "Branch-Loyal",
+    "size": 386,
+    "percentage": 58.484848484848484,
+    "recommendations": [
+      {
+        "type": "Channel",
+        "recommendation": "Branch-Based Campaigns",
+        "rationale": "Branch-loyal customers - in-branch promotions and relationship manager outreach"
+      }
+    ]
+  },
+  "1": {
+    "segment_name": "Premium-Multi-Card-Digital-First",
+    "size": 50,
+    "percentage": 7.575757575757576,
+    "recommendations": [
+      {
+        "type": "Product",
+        "recommendation": "Premium Credit Card Upgrade",
+        "rationale": "High credit limit customers - offer premium cards with rewards and benefits"
+      },
+      {
+        "type": "Strategy",
+        "recommendation": "Card Consolidation Program",
+        "rationale": "Multiple cards - offer consolidation with better benefits"
+      },
+      {
+        "type": "Channel",
+        "recommendation": "Digital-First Marketing",
+        "rationale": "High online engagement - target via email, app push notifications, social media"
+      },
+      {
+        "type": "Service",
+        "recommendation": "Self-Service Optimization",
+        "rationale": "Low call volume - promote self-service tools, reduce support costs"
+      }
+    ]
+  },
+  "2": {
+    "segment_name": "Basic-High-Touch",
+    "size": 224,
+    "percentage": 33.939393939393945,
+    "recommendations": [
+      {
+        "type": "Product",
+        "recommendation": "Credit Limit Increase Campaign",
+        "rationale": "Lower credit limit - opportunity to increase limit and spending"
+      },
+      {
+        "type": "Strategy",
+        "recommendation": "Additional Card Cross-Sell",
+        "rationale": "Single or few cards - offer specialized cards (travel, cashback, etc.)"
+      },
+      {
+        "type": "Service",
+        "recommendation": "Proactive Service & Support",
+        "rationale": "High call volume - assign dedicated support, proactive outreach to reduce issues"
+      }
+    ]
+  }
+}

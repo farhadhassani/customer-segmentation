@@ -1,0 +1,24 @@
+{
+  "0": [
+    "High Sl_No",
+    "High Total_visits_bank",
+    "Low Total_visits_online",
+    "Low Total_calls_made"
+  ],
+  "1": [
+    "High Sl_No",
+    "High Avg_Credit_Limit",
+    "High Total_Credit_Cards",
+    "Low Total_visits_bank",
+    "High Total_visits_online",
+    "Low Total_calls_made"
+  ],
+  "2": [
+    "Low Sl_No",
+    "Low Avg_Credit_Limit",
+    "Low Total_Credit_Cards",
+    "Low Total_visits_bank",
+    "High Total_visits_online",
+    "High Total_calls_made"
+  ]
+}

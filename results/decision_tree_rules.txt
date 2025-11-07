@@ -1,0 +1,25 @@
+DECISION TREE RULES FOR CLUSTER ASSIGNMENT
+======================================================================
+
+|--- Online_Visits_Per_Card <= 0.20
+|   |--- Online_Visits_Per_Card <= -0.56
+|   |   |--- Total_calls_made <= -0.43
+|   |   |   |--- class: 4
+|   |   |--- Total_calls_made >  -0.43
+|   |   |   |--- class: 0
+|   |--- Online_Visits_Per_Card >  -0.56
+|   |   |--- Total_calls_made <= -0.83
+|   |   |   |--- class: 2
+|   |   |--- Total_calls_made >  -0.83
+|   |   |   |--- class: 7
+|--- Online_Visits_Per_Card >  0.20
+|   |--- Calls_Per_1k_Limit <= -0.06
+|   |   |--- Online_Visits_Per_Card <= 0.33
+|   |   |   |--- class: 2
+|   |   |--- Online_Visits_Per_Card >  0.33
+|   |   |   |--- class: 5
+|   |--- Calls_Per_1k_Limit >  -0.06
+|   |   |--- Online_Visits_Per_Card <= 0.71
+|   |   |   |--- class: 6
+|   |   |--- Online_Visits_Per_Card >  0.71
+|   |   |   |--- class: 9
